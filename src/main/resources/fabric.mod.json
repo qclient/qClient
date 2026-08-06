@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "qclient",
+  "version": "${version}",
+  "name": "qClient",
+  "description": "qclient.net",
+  "authors": [
+    "qClient"
+  ],
+  "license": "MIT",
+  "icon": "assets/qclient/logo.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.qclient.client.QClient"
+    ]
+  },
+  "mixins": [
+    "qclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

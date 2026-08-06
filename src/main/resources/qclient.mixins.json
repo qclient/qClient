@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "com.qclient.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MinecraftClientMixin",
+    "CameraMixin",
+    "EntityMixin",
+    "LivingEntityMixin",
+    "KeyboardInputMixin",
+    "ClientDisplayNameMixin",
+    "MouseMixin",
+    "NetworkHandlerMixin",
+    "PlayerListEntryMixin",
+    "ChatPlaceholderMixin",
+    "InGameHudMixin",
+    "ScoreboardNameProtectMixin",
+    "InputAccessor",
+    "LiteralTextContentMixin",
+    "ClientPlayerEntityMixin",
+    "EntityRendererMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
